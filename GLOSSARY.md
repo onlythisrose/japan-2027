@@ -10,7 +10,7 @@
 
 **Departure day**: Apr 15. Flight leaves Narita at 6:30 pm. Morning only.
 
-**Cultural set piece**: A booked cultural experience shared by the Party: Kabuki at Kabukiza (Apr 14), Kyoto tea ceremony and kimono (Apr 13), and Miyako Odori in Gion (Apr 13), plus a guided Gion walk (Apr 10).
+**Cultural set piece**: A booked cultural experience shared by the Party: Kabuki at Nissay Theatre (Apr 14), Kyoto tea ceremony and kimono (Apr 13), and Miyako Odori in Gion (Apr 13), plus a guided Gion walk (Apr 10).
 
 **Private bath rule**: Every bath the Party uses is private or in-room.
 
