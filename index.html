@@ -150,20 +150,28 @@ const days = [
     {t:"2:00–4:00 pm", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
     {t:"Evening", free:true, title:"Free evening", note:"Dinner in Asakusa or near the hotel. Early night."},
    ]},
- { n:7, dow:"Wed", title:"Two paths, then Shibuya", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+ { n:7, dow:"Wed", title:"Two paths, then Shibuya or Enoshima", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    split:{
     beps:[
      {t:"10:50 am", title:"Meet at Ozeki supermarket", note:"Look for the Japan Food Travels sign.", links:[M("Map","Ozeki Shimokitazawa 2-9-5 Kitazawa Setagaya")]},
      {t:"11:00 am–2:00 pm", title:"Vegan food tour, Shimokitazawa", links:[M("Shimokitazawa","Shimokitazawa Station")]},
-     {t:"Afternoon", free:true, title:"Harajuku on your own", note:"A few minutes from Shimokitazawa. Takeshita Street and Meiji Jingu.", links:[M("Takeshita Street","Takeshita Street Harajuku"),M("Meiji Jingu","Meiji Jingu")]},
     ],
     duo:[
      {t:"9:00 am–2:00 pm", title:"Tokyo Disneyland", links:[M("Map","Tokyo Disneyland")]},
-     {t:"~3:00 pm", title:"Tokyo Station Character Street", links:[M("Map","Tokyo Character Street Tokyo Station")]},
     ]},
-   after:[
-    {t:"~5:00 pm", title:"Meet at the Hachiko statue", note:"Outside Shibuya Station's Hachiko Exit. Then the Scramble Crossing at dusk.", links:[M("Hachiko statue","Hachiko Statue Shibuya"),M("Scramble Crossing","Shibuya Scramble Crossing")]},
-    {t:"~6:00 pm", title:"Dinner with a view", note:"Restaurant not chosen yet. Ideas: Soak (18F, Miyashita Park North), Ce La Vi (18F) or the shabu-shabu spot on the 12F of Scramble Square. Beps eats beforehand.", links:[W("Soak","https://soaks.tokyo/"),M("Soak map","Soak Rooftop Restaurant Bar Miyashita Park North Shibuya"),M("Ce La Vi","CE LA VI Tokyo Shibuya"),M("Scramble Square","Shibuya Scramble Square")]},
+   options:[
+    {name:"Option A: Shibuya", stops:[
+     {t:"Afternoon", who:"beps", free:true, title:"Harajuku on your own", note:"A few minutes from Shimokitazawa. Takeshita Street and Meiji Jingu.", links:[M("Takeshita Street","Takeshita Street Harajuku"),M("Meiji Jingu","Meiji Jingu")]},
+     {t:"~3:00 pm", who:"duo", title:"Tokyo Station Character Street", links:[M("Map","Tokyo Character Street Tokyo Station")]},
+     {t:"~5:00 pm", title:"Meet at the Hachiko statue", note:"Outside Shibuya Station's Hachiko Exit. Then the Scramble Crossing at dusk.", links:[M("Hachiko statue","Hachiko Statue Shibuya"),M("Scramble Crossing","Shibuya Scramble Crossing")]},
+     {t:"~6:00 pm", title:"Dinner with a view", note:"Restaurant not chosen yet. Ideas: Soak (18F, Miyashita Park North), Ce La Vi (18F) or the shabu-shabu spot on the 12F of Scramble Square. Beps eats beforehand.", links:[W("Soak","https://soaks.tokyo/"),M("Soak map","Soak Rooftop Restaurant Bar Miyashita Park North Shibuya"),M("Ce La Vi","CE LA VI Tokyo Shibuya"),M("Scramble Square","Shibuya Scramble Square")]},
+    ]},
+    {name:"Option B: Enoshima", stops:[
+     {t:"~3:30 pm", who:"beps", title:"Arrive at Enoshima", note:"Odakyu line from Shimokitazawa to Katase-Enoshima, changing if needed, then walk over the bridge.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+     {t:"~4:00 pm", who:"duo", title:"Arrive at Enoshima", note:"Leave Disneyland at 2:00. Maihama to Tokyo Station, JR to Fujisawa, then Odakyu to Katase-Enoshima.", links:[M("Route end","Katase-Enoshima Station")]},
+     {t:"4:00–6:00 pm", title:"Cats and sunset on Enoshima", note:"Lower shrines, cat spotting and sunset a little after 6:00. Many shops close around 5:00 or 6:00. Lots of stairs.", links:[M("Enoshima","Enoshima Island")]},
+     {t:"~7:30 pm", title:"Back in Tokyo", note:"Dinner on your own. Times are estimates, so check a route planner."},
+    ]},
    ]},
  { n:8, dow:"Thu", title:"Mt. Fuji day trip", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    stops:[
@@ -247,7 +255,7 @@ const checklist = [
   ["Late January", "teamLab Planets tickets (non-refundable, changeable 3 times). Then Disneyland and Miyako Odori when sales open."],
   ["Noon on Apr 13", "Kabukiza single-act seats for Apr 14 go on sale at 12:00 pm Japan time the day before. The upgraded 2nd-level seats (right side, rows 3–5, 23 seats) aren't offered every day, and same-day sales end at 5:00 pm. Check the schedule and prices on Kabuki Web."],
   ["By mid-February", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Book refundable rates."],
-  ["Shibuya view dinner (Apr 7)", "Pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
+  ["Shibuya view dinner (Apr 7)", "Only for the Shibuya path: pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
   ["About Mar 15", "Cappiness Oshiage for Apr 14, 3:00 pm."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
   ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6, 2:00 pm),Vegan tours (Apr 7; Apr 12 once it can be booked), Gion walk, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop or Nishiki tour, Suishin."],
@@ -281,6 +289,10 @@ document.getElementById("days").innerHTML = days.map(d => {
     body += `<div class="split" style="margin-top:18px">
       <div class="col"><h4 class="b">Beps</h4>${list(d.split.beps,"beps").replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div>
       <div class="col"><h4 class="d">SW &amp; SL</h4>${list(d.split.duo,"duo").replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div></div>`;
+  }
+  if(d.options){
+    body += `<p class="stay">After 2:00 pm, pick one path:</p><div class="split">` + d.options.map(o =>
+      `<div class="col"><h4>${esc(o.name)}</h4>${list(o.stops).replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div>`).join("") + `</div>`;
   }
   if(d.after) body += list(d.after);
   return `<section class="day" id="d${d.n}" style="--c:${d.c}">
