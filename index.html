@@ -255,30 +255,30 @@ const days = [
    ]},
  { n:14, dow:"Wed", title:"Back to Tokyo for Kabuki", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    stops:[
-    {t:"~9:30 am", title:"Check out of the Kyoto hotel", note:"Checkout is at 11:00 am, so there's no rush. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
-    {t:"10:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
+    {t:"~7:15 am", title:"Check out of the Kyoto hotel", note:"An early start for the 8:00 train. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
+    {t:"8:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
    ],
-   pick:"After arriving in Tokyo (about 12:10 pm)",
+   pick:"After arriving in Tokyo (about 10:15 am)",
    options:[
     {name:"Option A: Petit Mura cats", stops:[
-     {t:"~12:30 pm", title:"Train to Kichijoji", note:"JR Chuo Line from Tokyo Station, about 30 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
-     {t:"~1:00–3:00 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm. Leave by about 3:00 for Kabuki.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
+     {t:"~10:30 am", title:"Train to Kichijoji", note:"JR Chuo Line from Tokyo Station, about 30 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
+     {t:"~11:00 am–3:00 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm. Leave by about 3:00 for Kabuki.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
      {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
     ]},
     {name:"Option B: Enoshima", stops:[
-     {t:"~12:30 pm", title:"Train to Enoshima", note:"Get off the Shinkansen at Shinagawa and leave overnight bags in a locker. JR to Fujisawa, then Odakyu to Katase-Enoshima.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
-     {t:"~2:00 pm", title:"Cats on Enoshima", note:"Lunch on the way or on the island. Leave by about 4:00 pm for Kabuki.", links:[M("Enoshima","Enoshima Island")]},
-     {t:"~5:30 pm", title:"Back in Ginza", note:"About 1.5 hours from the island. Times are estimates, so check a route planner."},
+     {t:"~10:30 am", title:"Train to Enoshima", note:"Get off the Shinkansen at Shinagawa and leave overnight bags in a locker. JR to Fujisawa, then Odakyu to Katase-Enoshima.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+     {t:"~12:00 pm", title:"Cats on Enoshima", note:"Lunch on the way or on the island. Leave by about 3:00 pm for Kabuki.", links:[M("Enoshima","Enoshima Island")]},
+     {t:"~4:30 pm", title:"Back in Ginza", note:"About 1.5 hours from the island. Times are estimates, so check a route planner."},
     ]},
     {name:"Option C: Asakusa", stops:[
-     {t:"Afternoon", free:true, title:"Free time in Asakusa", note:"Senso-ji (main hall closes at 5:00 pm), Imado Shrine (closes at 4:00 pm, so go before the sword experience) and Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
+     {t:"From ~11:00 am", free:true, title:"Free time in Asakusa", note:"Senso-ji (main hall closes at 5:00 pm), Imado Shrine (closes at 4:00 pm, so go before the sword experience) and Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
      {t:"2:00–4:00 pm", who:"opt", title:"Optional: sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
      {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
     ]},
    ],
    after:[
-    {t:"~4:00–5:00 pm", who:"opt", title:"Optional: Itoya stationery, Ginza", note:"A short walk from Kabukiza. Too tight if coming from Enoshima. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
-    {t:"Evening", title:"Kabuki at Kabukiza", note:"On the Enoshima path, pick a late act or skip Kabuki. Single-act tickets go on sale at 12:00 pm Japan time the day before (Apr 13). The upgraded 2nd-level seats are better but not offered every day, and same-day sales end at 5:00 pm. Dinner can be at the theatre (check what's on offer). From Asakusa it's about 20 minutes or less on the Toei Asakusa Line direct to Higashi-Ginza, which connects to the theatre; from Kichijoji allow about 45 minutes (estimates, so check a route planner).", links:[W("Single-act tickets","https://www.kabukiweb.net/about/ticket/single-act-tickets/2ndupgrade/"),M("Map","Kabukiza Theatre Ginza")]},
+    {t:"~4:00–5:00 pm", who:"opt", title:"Optional: Itoya stationery, Ginza", note:"A short walk from Kabukiza. Only a quick visit if coming from Enoshima. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
+    {t:"Evening", title:"Kabuki at Kabukiza", note:"Single-act tickets go on sale at 12:00 pm Japan time the day before (Apr 13). The upgraded 2nd-level seats are better but not offered every day, and same-day sales end at 5:00 pm. Dinner can be at the theatre (check what's on offer). From Asakusa it's about 20 minutes or less on the Toei Asakusa Line direct to Higashi-Ginza, which connects to the theatre; from Kichijoji allow about 45 minutes (estimates, so check a route planner).", links:[W("Single-act tickets","https://www.kabukiweb.net/about/ticket/single-act-tickets/2ndupgrade/"),M("Map","Kabukiza Theatre Ginza")]},
    ]},
  { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
    stops:[
