@@ -142,12 +142,24 @@ const days = [
     {t:"Evening", title:"Train to Ueno and check in", note:"Two rooms.", links:[W("Hotel website","https://www.gardenhotels.co.jp/ueno/eng/"),M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
     {t:"Evening", free:true, title:"Free evening", note:"Simple dinner nearby."},
    ]},
- { n:6, dow:"Tue", title:"teamLab and Asakusa", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+ { n:6, dow:"Tue", title:"teamLab, then Asakusa or Enoshima", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    stops:[
     {t:"9:00 am", title:"teamLab Planets", note:"Barefoot, with water up to knee height. Wear shorts. Lockers are small.", links:[W("Tickets","https://teamlabplanets.dmm.com/en/ticket"),M("Map","teamLab Planets TOKYO Toyosu")]},
     {t:"~11:00 am", title:"Lunch at Vegan Ramen UZU", note:"Inside teamLab Planets. One miso ramen on the menu.", links:[W("Menu","https://vegan-uzu.com/pages/uzu-tokyo-en"),W("Reserve","https://www.tablecheck.com/shops/uzu-vegan/reserve")]},
-    {t:"Before 2:00 pm", free:true, title:"Free time in Asakusa", note:"Explore at your own pace, including Senso-ji, Tokyo's oldest temple, and Imado Shrine (今戸神社), known for maneki neko lucky cats, about 15 minutes' walk north. Visit the shrine now, since it closes at 4:00 pm. The Senso-ji main hall closes at 5:00 pm. Also browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
-    {t:"2:00–4:00 pm", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+   ],
+   pick:"After lunch",
+   options:[
+    {name:"Option A: Asakusa", stops:[
+      {t:"Before 2:00 pm", free:true, title:"Free time in Asakusa", note:"Explore at your own pace, including Senso-ji, Tokyo's oldest temple, and Imado Shrine (今戸神社), known for maneki neko lucky cats, about 15 minutes' walk north. Visit the shrine now, since it closes at 4:00 pm. The Senso-ji main hall closes at 5:00 pm. Also browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
+      {t:"2:00–4:00 pm", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+    ]},
+    {name:"Option B: Enoshima", stops:[
+     {t:"~12:30 pm", title:"Train to Enoshima", note:"From Toyosu to Shimbashi, JR to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours, an estimate.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+     {t:"~2:00 pm", title:"Cats and shrines on Enoshima", note:"Shrines, cat spotting and lots of stairs. Sunset is a little after 6:00 pm.", links:[M("Enoshima","Enoshima Island")]},
+     {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Replaces the sword experience."},
+    ]},
+   ],
+   after:[
     {t:"Evening", free:true, title:"Free evening", note:"Dinner in Asakusa or near the hotel. Early night."},
    ]},
  { n:7, dow:"Wed", title:"Two paths, then Shibuya or Enoshima", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
@@ -258,7 +270,7 @@ const checklist = [
   ["Shibuya view dinner (Apr 7)", "Only for the Shibuya path: pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
   ["About Mar 15", "Cappiness Oshiage for Apr 14, 3:00 pm."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
-  ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6, 2:00 pm),Vegan tours (Apr 7; Apr 12 once it can be booked), Gion walk, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop or Nishiki tour, Suishin."],
+  ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6, 2:00 pm, Asakusa path only), Vegan tours (Apr 7; Apr 12 once it can be booked), Gion walk, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop or Nishiki tour, Suishin."],
   ["Before leaving", "Luggage forwarding, Suica/PASMO, an eSIM."],
 ];
 
@@ -291,7 +303,7 @@ document.getElementById("days").innerHTML = days.map(d => {
       <div class="col"><h4 class="d">SW &amp; SL</h4>${list(d.split.duo,"duo").replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div></div>`;
   }
   if(d.options){
-    body += `<p class="stay">After 2:00 pm, pick one path:</p><div class="split">` + d.options.map(o =>
+    body += `<p class="stay">${d.pick || "After 2:00 pm"}, pick one path:</p><div class="split">` + d.options.map(o =>
       `<div class="col"><h4>${esc(o.name)}</h4>${list(o.stops).replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div>`).join("") + `</div>`;
   }
   if(d.after) body += list(d.after);
