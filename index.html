@@ -243,10 +243,25 @@ const days = [
    stops:[
     {t:"~9:30 am", title:"Check out of the Kyoto hotel", note:"Checkout is at 11:00 am, so there's no rush. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
     {t:"10:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
-    {t:"Midday", free:true, title:"Free time", note:"Lunch before Cappiness."},
-    {t:"3:00 pm", title:"Cappiness capybara café", note:"Oshiage, next to Skytree. A 40-minute session; a new one starts every 45 minutes. Bookable 30 days ahead.", links:[W("Website","https://cappiness.jp/"),M("Map","Cappiness Oshiage")]},
-    {t:"Before or after", who:"opt", title:"Optional: Tokyo Skytree observation deck", note:"Right next to Cappiness. A 634 m tower with decks at about 350 m and 450 m. Check ticket times and prices.", links:[M("Map","Tokyo Skytree")]},
-    {t:"Evening", title:"Kabuki at Kabukiza", note:"Single-act tickets go on sale at 12:00 pm Japan time the day before (Apr 13). The upgraded 2nd-level seats are better but not offered every day, and same-day sales end at 5:00 pm. Dinner can be at the theatre (check what's on offer). From Oshiage it's about 20 minutes on the Toei Asakusa Line direct to Higashi-Ginza, which connects to the theatre (an estimate, so check a route planner).", links:[W("Single-act tickets","https://www.kabukiweb.net/about/ticket/single-act-tickets/2ndupgrade/"),M("Map","Kabukiza Theatre Ginza")]},
+   ],
+   pick:"After arriving in Tokyo (about 12:10 pm)",
+   options:[
+    {name:"Option A: Capybaras and Skytree", stops:[
+      {t:"Midday", free:true, title:"Free time", note:"Lunch before Cappiness."},
+      {t:"3:00 pm", title:"Cappiness capybara café", note:"Oshiage, next to Skytree. A 40-minute session; a new one starts every 45 minutes. Bookable 30 days ahead.", links:[W("Website","https://cappiness.jp/"),M("Map","Cappiness Oshiage")]},
+      {t:"Before or after", who:"opt", title:"Optional: Tokyo Skytree observation deck", note:"Right next to Cappiness. A 634 m tower with decks at about 350 m and 450 m. Check ticket times and prices.", links:[M("Map","Tokyo Skytree")]},
+    ]},
+    {name:"Option B: Enoshima", stops:[
+     {t:"~12:30 pm", title:"Train to Enoshima", note:"Get off the Shinkansen at Shinagawa and leave overnight bags in a locker. JR to Fujisawa, then Odakyu to Katase-Enoshima.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+     {t:"~2:00 pm", title:"Cats on Enoshima", note:"Lunch on the way or on the island. Leave by about 4:00 pm for Kabuki.", links:[M("Enoshima","Enoshima Island")]},
+     {t:"~5:30 pm", title:"Back in Ginza", note:"About 1.5 hours from the island. Times are estimates, so check a route planner."},
+    ]},
+    {name:"Option C: Asakusa", stops:[
+     {t:"Afternoon", free:true, title:"Free time in Asakusa", note:"Senso-ji (main hall closes at 5:00 pm), Imado Shrine (closes at 4:00 pm) and Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
+    ]},
+   ],
+   after:[
+    {t:"Evening", title:"Kabuki at Kabukiza", note:"On the Enoshima path, pick a late act or skip Kabuki. Single-act tickets go on sale at 12:00 pm Japan time the day before (Apr 13). The upgraded 2nd-level seats are better but not offered every day, and same-day sales end at 5:00 pm. Dinner can be at the theatre (check what's on offer). From Oshiage or Asakusa it's about 20 minutes or less on the Toei Asakusa Line direct to Higashi-Ginza, which connects to the theatre (an estimate, so check a route planner).", links:[W("Single-act tickets","https://www.kabukiweb.net/about/ticket/single-act-tickets/2ndupgrade/"),M("Map","Kabukiza Theatre Ginza")]},
    ]},
  { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
    stops:[
@@ -270,7 +285,7 @@ const checklist = [
   ["Noon on Apr 13", "Kabukiza single-act seats for Apr 14 go on sale at 12:00 pm Japan time the day before. The upgraded 2nd-level seats (right side, rows 3–5, 23 seats) aren't offered every day, and same-day sales end at 5:00 pm. Check the schedule and prices on Kabuki Web."],
   ["By mid-February", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Book refundable rates."],
   ["Shibuya view dinner (Apr 7)", "Only for the Shibuya path: pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
-  ["About Mar 15", "Cappiness Oshiage for Apr 14, 3:00 pm."],
+  ["About Mar 15", "Cappiness Oshiage for Apr 14, 3:00 pm (capybara path only)."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
   ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6, 2:00 pm, Asakusa path only), Vegan tours (Apr 7; Apr 12 once it can be booked), Gion walk, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop or Nishiki tour, Suishin."],
   ["Before leaving", "Luggage forwarding, Suica/PASMO, an eSIM."],
