@@ -255,29 +255,26 @@ const days = [
    stops:[
     {t:"~7:15 am", title:"Check out of the Kyoto hotel", note:"An early start for the 8:00 train. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
     {t:"8:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
-    {t:"11:30 am or 4:00 pm", title:"Kabuki could come before the three paths", note:"11:30 am show: go to Nissay Theatre first after arriving, then pick a path with less time. 4:00 pm show (start time still provisional): do a path first and leave in time."},
+    {t:"11:30 am", title:"Kabuki at Nissay Theatre", note:"Drop overnight bags in a locker and be there by about 11:00. In Yurakucho, near Ginza (Kabukiza is closed all of April 2027). Seats 16,000, 8,000 or 5,000 yen. General sale opens Feb 21, 2027 at 10:00 am Japan time. No single-act tickets listed. Not yet booked.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
+    {t:"After kabuki", who:"opt", title:"Optional: Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
    ],
-   pick:"After arriving in Tokyo (about 10:15 am)",
+   pick:"After kabuki (end time not announced; about 3:00 pm assumed)",
    options:[
     {name:"Option A: Petit Mura cats", stops:[
-     {t:"~10:30 am", title:"Train to Kichijoji", note:"JR Chuo Line from Tokyo Station, about 30 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
-     {t:"~11:00 am–3:00 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm. For the 4:00 show, leave by about 2:45.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
+     {t:"~3:15 pm", title:"Train to Kichijoji", note:"From Yurakucho, about 40 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
+     {t:"~4:00 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
      {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
     ]},
     {name:"Option B: Enoshima", stops:[
-     {t:"~10:30 am", title:"Train to Enoshima", note:"Get off the Shinkansen at Shinagawa and leave overnight bags in a locker. JR to Fujisawa, then Odakyu to Katase-Enoshima.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
-     {t:"~12:00 pm", title:"Cats on Enoshima", note:"Lunch on the way or on the island. For the 4:00 show, leave by about 2:00.", links:[M("Enoshima","Enoshima Island")]},
-     {t:"~3:30 pm", title:"Back near the theatre", note:"About 1.5 hours from the island. Times are estimates, so check a route planner."},
+     {t:"~3:15 pm", title:"Train to Enoshima", note:"JR from Shimbashi to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+     {t:"~4:45 pm", title:"Cats and sunset on Enoshima", note:"A short visit: sunset is a little after 6:00 and many shops close around 5:00 or 6:00.", links:[M("Enoshima","Enoshima Island")]},
+     {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Times are estimates, so check a route planner."},
     ]},
     {name:"Option C: Asakusa", stops:[
-     {t:"From ~11:00 am", free:true, title:"Free time in Asakusa", note:"Senso-ji (main hall closes at 5:00 pm), Imado Shrine (closes at 4:00 pm, so go before the sword experience) and Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
-     {t:"2:00–4:00 pm", who:"opt", title:"Optional: sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking. It clashes with the 4:00 kabuki show.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+     {t:"~3:30 pm", free:true, title:"Free time in Asakusa", note:"Imado Shrine closes at 4:00 pm and the Senso-ji main hall at 5:00 pm. Nakamise Shopping Street too.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
+     {t:"Later slot", who:"opt", title:"Optional: sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking. The usual 2:00 pm slot clashes with kabuki, so book only if a later one is offered.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
      {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
     ]},
-   ],
-   after:[
-    {t:"Before or after kabuki", who:"opt", title:"Optional: Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
-    {t:"11:30 am or 4:00 pm", title:"Kabuki at Nissay Theatre", note:"In Yurakucho, near Ginza (Kabukiza is closed all of April 2027). Seats 16,000, 8,000 or 5,000 yen. General sale opens Feb 21, 2027 at 10:00 am Japan time. No single-act tickets listed. Not yet booked.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
    ]},
  { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
    stops:[
@@ -298,7 +295,7 @@ const stays = [
 const checklist = [
   ["Now", "Contact Seifuso (phone 0269-33-3295, 9:00–20:00, or the booking site). Ask how far ahead to request vegan meals, two rooms for three, and the private Shinzan Hinoki bath for Beps and SW. Bring cash."],
   ["Late January", "teamLab Planets tickets (non-refundable, changeable 3 times). Then Disneyland and Miyako Odori when sales open."],
-  ["Feb 21, 10:00 am Japan time", "Nissay Theatre kabuki tickets for Apr 14 go on sale. Choose the 11:30 am or 4:00 pm show."],
+  ["Feb 21, 10:00 am Japan time", "Nissay Theatre kabuki tickets for Apr 14 go on sale. Book the 11:30 am show."],
   ["By mid-February", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Book refundable rates."],
   ["Shibuya view dinner (Apr 7)", "Pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
