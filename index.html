@@ -151,8 +151,8 @@ const days = [
    options:[
     {name:"Option A: Asakusa", stops:[
       {t:"Before 2:00 pm", free:true, title:"Free time in Asakusa", note:"Explore at your own pace, including Senso-ji, Tokyo's oldest temple, and Imado Shrine (今戸神社), known for maneki neko lucky cats, about 15 minutes' walk north. Visit the shrine now, since it closes at 4:00 pm. The Senso-ji main hall closes at 5:00 pm. Also browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
-      {t:"2:00–4:00 pm", who:"opt", title:"Optional: sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
-     {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
+      {t:"2:00–4:00 pm", who:"opt", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+     {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
     ]},
     {name:"Option B: Enoshima", stops:[
      {t:"~12:30 pm", title:"Train to Enoshima", note:"From Toyosu to Shimbashi, JR to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours, an estimate.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
@@ -162,7 +162,7 @@ const days = [
     {name:"Option C: Petit Mura cats", stops:[
      {t:"~12:30 pm", title:"Train to Kichijoji", note:"From Toyosu via Tokyo Station, then the JR Chuo Line. About 50 minutes, an estimate.", links:[M("Kichijoji Station","Kichijoji Station")]},
      {t:"~1:30 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm. About 45 minutes back to Ueno afterward.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
-     {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
+     {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
     ]},
    ],
    after:[
@@ -171,19 +171,19 @@ const days = [
  { n:7, dow:"Wed", title:"Sailor Moon, then Shibuya", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    split:{
     beps:[
-     {t:"~9:00–10:15 am", who:"opt", title:"Optional: Gotokuji temple (Beps)", note:"The lucky cat temple, a few stops from Shimokitazawa. Charm office listed 8:00 am to 3:00 pm. Leave by about 10:15 for the 10:50 meeting.", links:[M("Map","豪徳寺 世田谷区豪徳寺2-24-7")]},
+     {t:"~8:00–10:15 am", free:true, title:"Free morning", note:"Explore at will"},
      {t:"10:50 am", title:"Meet at Ozeki supermarket", note:"Look for the Japan Food Travels sign.", links:[M("Map","Ozeki Shimokitazawa 2-9-5 Kitazawa Setagaya")]},
      {t:"11:00 am–2:00 pm", title:"Vegan food tour, Shimokitazawa", links:[M("Shimokitazawa","Shimokitazawa Station")]},
     ],
     duo:[
      {t:"9:00 am–1:00 pm", title:"Tokyo Disneyland", links:[M("Map","Tokyo Disneyland")]},
-     {t:"~1:30 pm", who:"opt", title:"Optional: Tokyo Station Character Street", note:"A quick stop on the way to Harajuku. Leave by about 2:00.", links:[M("Map","Tokyo Character Street Tokyo Station")]},
+     {t:"~1:30 pm", who:"opt", title:"Tokyo Station Character Street", note:"A quick stop on the way to Harajuku. Leave by about 2:00.", links:[M("Map","Tokyo Character Street Tokyo Station")]},
     ]},
    after:[
     {t:"~2:30 pm", title:"Meet outside the Sailor Moon Store", note:"Everyone meets here, then goes in together. Laforet Harajuku, B0.5F. Usually open from 11:00 am; closing time varies by listing, so check.", links:[W("Store website","https://sailormoon-store.com/"),M("Map","Sailor Moon Store Laforet Harajuku")]},
     {t:"Afternoon", free:true, title:"Explore Harajuku", note:"Takeshita Street and Meiji Jingu.", links:[M("Takeshita Street","Takeshita Street Harajuku"),M("Meiji Jingu","Meiji Jingu")]},
-    {t:"~5:00 pm", who:"opt", title:"Optional: Saint Marc Café, Shibuya", note:"2-29-8 Dogenzaka. Check that it is still open.", links:[M("Map","サンマルクカフェ 渋谷道玄坂 Shibuya Dogenzaka 2-29-8")]},
-    {t:"~5:00 pm", who:"opt", title:"Optional: Shibuya Loft", note:"Stationery. Check hours.", links:[M("Map","Shibuya Loft")]},
+    {t:"~5:00 pm", who:"opt", title:"Saint Marc Café, Shibuya", note:"2-29-8 Dogenzaka. Check that it is still open.", links:[M("Map","サンマルクカフェ 渋谷道玄坂 Shibuya Dogenzaka 2-29-8")]},
+    {t:"~5:00 pm", who:"opt", title:"Shibuya Loft", note:"Stationery. Check hours.", links:[M("Map","Shibuya Loft")]},
     {t:"~5:00 pm", title:"Hachiko statue and Scramble Crossing", note:"Head to Shibuya together. The statue is outside Shibuya Station's Hachiko Exit; see the crossing at dusk.", links:[M("Hachiko statue","Hachiko Statue Shibuya"),M("Scramble Crossing","Shibuya Scramble Crossing")]},
     {t:"~6:00 pm", title:"Dinner with a view", note:"Restaurant not chosen yet. Ideas: Soak (18F, Miyashita Park North), Ce La Vi (18F) or the shabu-shabu spot on the 12F of Scramble Square. Beps eats beforehand.", links:[W("Soak","https://soaks.tokyo/"),M("Soak map","Soak Rooftop Restaurant Bar Miyashita Park North Shibuya"),M("Ce La Vi","CE LA VI Tokyo Shibuya"),M("Scramble Square","Shibuya Scramble Square")]},
    ]},
@@ -203,7 +203,7 @@ const days = [
  { n:10, dow:"Sat", title:"Travel day to Kyoto", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
    stops:[
     {t:"By 10:00 am", title:"Check out of Seifuso", note:"Then the Nagano Dentetsu line to Nagano (about 38 minutes), the Hokuriku Shinkansen to Tokyo (about 1 hour 40 minutes) and the Tokaido Shinkansen to Kyoto (about 2 hours 10 minutes). About 5.5 hours door to door. Check the 2027 timetables.", links:[M("Nagano Station","Nagano Station")]},
-    {t:"Mid-afternoon", title:"Arrive in Kyoto and check in", note:"Two rooms. Then a short rest.", links:[W("Hotel website","https://www.gardenhotels.co.jp/kyoto-station/eng/"),M("Hotel","Mitsui Garden Hotel Kyoto Station")]},
+    {t:"~3 pm", title:"Arrive in Kyoto and check in", note:"Two rooms. Then a short rest.", links:[W("Hotel website","https://www.gardenhotels.co.jp/kyoto-station/eng/"),M("Hotel","Mitsui Garden Hotel Kyoto Station")]},
     {t:"Late afternoon", free:true, title:"Free time", note:"Find convenience store snacks to keep us going while we're out and about."},
     {t:"~4:45 pm", title:"Dinner near Kyoto Station", note:"About an hour, finishing by 5:45 so you reach the meeting point before 6:00.", links:[M("Kyoto Station area","Kyoto Station")]},
     {t:"6:00–9:00 pm", title:"Kyoto Night Tour: Samurai Secrets and Gion Dark History", note:"3 hours. Meet at 600 Higashishiokoji Kamadonocho, Shimogyo Ward, outside Kyoto Station. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Kyoto-Night-Tour-Samurai-Secrets-and-Gion-Dark-History/d332-5634116P12"),M("Meeting point","600 Higashishiokoji Kamadonocho Shimogyo Ward Kyoto 600-8215")]},
@@ -214,9 +214,10 @@ const days = [
     {t:"7:00 am", title:"Meet at 7-Eleven Heart-In", note:"JR Kyoto Station Central Entrance. The tour departs at 7:15.", links:[M("Map","7-Eleven Heart-In JR Kyoto Station Central Entrance")]},
     {t:"7:15 am", title:"Early Bird tour, 4–5 hours", note:"Fushimi Inari (1.5 hours), Arashiyama Bamboo Forest (1 hour), Tenryu-ji (1 hour, admission included) and Togetsukyo Bridge (15 minutes).", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Kyoto-Nature-and-History-Early-Morning-Tour-with-Local-Tour-Guide/d332-470367P1"),M("Fushimi Inari","Fushimi Inari Taisha"),M("Arashiyama","Arashiyama Bamboo Grove"),M("Tenryu-ji","Tenryu-ji Kyoto")]},
     {t:"~Noon", free:true, title:"Free time", note:"Lunch and a rest."},
-    {t:"Anytime", who:"opt", title:"Optional: kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
-    {t:"Anytime", who:"opt", title:"Optional: chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
-    {t:"Anytime", who:"opt", title:"Optional: explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
+    {t:"Anytime", who:"opt", title:"A samurai experience", note:"TBD"},
+    {t:"Anytime", who:"opt", title:"Kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
+    {t:"Anytime", who:"opt", title:"Chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
+    {t:"Anytime", who:"opt", title:"Explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
     {t:"6:00 pm", title:"Dinner at Suishin: Saiin or Kyoto Station", note:"Choose one. Saiin branch: B1F of the Rhino Hotel. Take the Hankyu line from Kawaramachi to Saiin. Or the Kyoto Station branch (Sumibiyaki Sakabo Suishin): SK Building 2F, 719 Higashishiokojicho, about 2 minutes from the station and near your hotel. Check that it serves kamameshi.", links:[M("Saiin map","Sake to Kamameshi Suishin Saiin Kyoto"),M("Station map","炭火焼 酒房すいしん 京都駅前店"),W("Station branch site","https://k844422.gorp.jp/")]},
    ]},
  { n:12, dow:"Mon", title:"Free day in Kyoto, or Hiroshima", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
@@ -225,12 +226,12 @@ const days = [
     {name:"Option A: Free day in Kyoto", stops:[
       {t:"11:30 am–2:00 pm", who:"beps", title:"Tentative: vegan lunch tour, Shimabara", note:"Not bookable yet. Meet at B&B Hachi, 西新屋敷揚屋町46-3, Shimogyo Ward.", links:[W("Tour page","https://www.getyourguide.com/kyoto-l96826/hidden-vegan-kyoto-vegan-local-food-journey-with-a-local-t1065892?date_from=2027-04-12"),M("Map","B&B Hachi 〒600-8828 京都府京都市下京区西新屋敷揚屋町46-3")]},
       {t:"All day", free:true, title:"Free time", note:"Explore at your own pace. Lunch and dinner on your own."},
-      {t:"Anytime", who:"opt", title:"Optional: explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
-      {t:"Anytime", who:"opt", title:"Optional: kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
-      {t:"Anytime", who:"opt", title:"Optional: chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
-      {t:"Anytime", who:"opt", title:"Optional: Ninna-ji for late blossoms", note:"The Omuro cherries bloom late, so they are a good chance if other trees are past peak. Check the forecast and opening hours.", links:[M("Map","Ninna-ji")]},
-     {t:"Anytime", who:"opt", title:"Optional: Kyoto Loft, stationery", note:"Backup for Shibuya. In Mina Kyoto on Kawaramachi-dori below Sanjo. Listed hours 11:00 am to 9:00 pm; check before going.", links:[M("Map","京都ロフト ミーナ京都")]},
-     {t:"Anytime", who:"opt", title:"Optional: Hands Kyoto, stationery", note:"Backup for Shibuya. On Shijo-dori just east of Karasuma. Listed hours 10:00 am to 8:30 pm; check before going.", links:[W("Store page","https://kyoto.hands.net/"),M("Map","ハンズ京都店")]},
+      {t:"Anytime", who:"opt", title:"A samurai experience", note:"TBD"},{t:"Anytime", who:"opt", title:"Kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
+      {t:"Anytime", who:"opt", title:"Chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
+      {t:"Anytime", who:"opt", title:"Explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
+      {t:"Anytime", who:"opt", title:"Ninna-ji for late blossoms", note:"The Omuro cherries bloom late, so they are a good chance if other trees are past peak. Check the forecast and opening hours.", links:[M("Map","Ninna-ji")]},
+     {t:"Anytime", who:"opt", title:"Kyoto Loft, stationery", note:"Backup for Shibuya. In Mina Kyoto on Kawaramachi-dori below Sanjo. Listed hours 11:00 am to 9:00 pm; check before going.", links:[M("Map","京都ロフト ミーナ京都")]},
+     {t:"Anytime", who:"opt", title:"Hands Kyoto, stationery", note:"Backup for Shibuya. On Shijo-dori just east of Karasuma. Listed hours 10:00 am to 8:30 pm; check before going.", links:[W("Store page","https://kyoto.hands.net/"),M("Map","ハンズ京都店")]},
     ]},
     {name:"Option B: Hiroshima and Miyajima", stops:[
      {t:"~7:00 am", title:"Shinkansen Kyoto to Hiroshima", note:"About 1 hour 40 minutes, roughly 11,500 yen each way. Check the timetable and fare.", links:[M("Hiroshima Station","Hiroshima Station")]},
@@ -239,7 +240,7 @@ const days = [
     ]},
    ],
    after:[
-    {t:"~7:00 pm", who:"opt", title:"Optional: teamLab Biovortex Kyoto, all together", note:"An evening activity for everyone, after either plan. About 7 minutes' walk from Kyoto Station. Last entry 7:30 pm, closes 9:00 pm. Adults about 3,800 yen. Book a 7:00 slot.", links:[W("Official site","https://www.teamlab.art/e/kyoto/"),M("Map","teamLab Biovortex Kyoto 21-5 Higashikujo Higashi-Iwamotocho Minami-ku Kyoto")]},
+    {t:"~7:00 pm", who:"opt", title:"teamLab Biovortex Kyoto, all together", note:"An evening activity for everyone, after either plan. About 7 minutes' walk from Kyoto Station. Last entry 7:30 pm, closes 9:00 pm. Adults about 3,800 yen. Book a 7:00 slot.", links:[W("Official site","https://www.teamlab.art/e/kyoto/"),M("Map","teamLab Biovortex Kyoto 21-5 Higashikujo Higashi-Iwamotocho Minami-ku Kyoto")]},
    ]},
  { n:13, dow:"Tue", title:"Kimono, tea and Miyako Odori", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
    stops:[
@@ -255,8 +256,8 @@ const days = [
    stops:[
     {t:"~7:15 am", title:"Check out of the Kyoto hotel", note:"An early start for the 8:00 train. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
     {t:"8:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
-    {t:"11:30 am", title:"Kabuki at Nissay Theatre", note:"Drop overnight bags in a locker and be there by about 11:00. In Yurakucho, near Ginza (Kabukiza is closed all of April 2027). Seats 16,000, 8,000 or 5,000 yen. General sale opens Feb 21, 2027 at 10:00 am Japan time. No single-act tickets listed. Not yet booked.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
-    {t:"~1:00 pm", who:"opt", title:"Optional: Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Adds time before the hotel stop. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
+    {t:"11:30 am", who:"opt", title:"Kabuki at Nissay Theatre", note:"This can't be scheduled for sure until February. Set times and duration are currently unknown. Drop overnight bags in a locker and be there by about 11:00. In Yurakucho, near Ginza. General sale opens Feb 21, 2027 at 10:00 am Japan time.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
+    {t:"~1:00 pm", who:"opt", title:"Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Adds time before the hotel stop. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
     {t:"~1:30 pm", title:"Check in or drop bags at the Ueno hotel", note:"About 10 minutes on the JR Yamanote line from Yurakucho. Check-in is usually 3:00 pm, so you may only be able to leave bags.", links:[M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
    ],
    pick:"After the hotel stop (leaving Ueno about 2:00 pm)",
@@ -264,7 +265,7 @@ const days = [
     {name:"Option A: Petit Mura cats", stops:[
      {t:"~2:00 pm", title:"Train to Kichijoji", note:"From Ueno, about 40 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
      {t:"~2:45 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
-     {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
+     {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
     ]},
     {name:"Option B: Enoshima", stops:[
      {t:"~2:00 pm", title:"Train to Enoshima", note:"JR from Ueno to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
@@ -273,14 +274,13 @@ const days = [
     ]},
     {name:"Option C: Asakusa", stops:[
      {t:"~2:15 pm", free:true, title:"Free time in Asakusa", note:"Imado Shrine closes at 4:00 pm and the Senso-ji main hall at 5:00 pm. Nakamise Shopping Street too.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
-     {t:"5:00 pm", who:"opt", title:"Optional: sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking. Confirm a 5:00 pm slot is offered when booking. Visit Senso-ji first.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
-     {t:"Anytime", who:"opt", title:"Optional: Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
+     {t:"5:00 pm", who:"opt", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking. Confirm a 5:00 pm slot is offered when booking. Visit Senso-ji first.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+     {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
     ]},
    ]},
  { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
    stops:[
-    {t:"7:00 am", who:"opt", title:"Optional: Gotokuji temple", note:"The lucky cat temple. Check out and leave bags first, then leave Ueno around 7:00. Arrive about 8:00, when the charm office is listed to open. Be back by 12:45 for bags.", links:[M("Map","豪徳寺 世田谷区豪徳寺2-24-7")]},
-    {t:"By 11:00 am", title:"Check out and leave bags at the front desk", note:"Checkout is at 11:00 am."},
+    {t:"7:00 am", title:"Gotokuji temple", note:"The lucky cat temple. Check out and leave bags first, then leave Ueno around 7:00. Arrive about 8:00, when the charm office is listed to open. Be back by 12:45 for bags.", links:[M("Map","豪徳寺 世田谷区豪徳寺2-24-7")]},
     {t:"12:45 pm", title:"Pick up bags at the hotel"},
     {t:"~1:00 pm", title:"Skyliner to Narita", note:"Arrive by about 3:30 pm.", links:[M("Narita Airport","Narita International Airport")]},
     {t:"6:30 pm", title:"Flight home"},
@@ -294,10 +294,10 @@ const stays = [
 ];
 
 const checklist = [
-  ["Now", "Contact Seifuso (phone 0269-33-3295, 9:00–20:00, or the booking site). Ask how far ahead to request vegan meals, two rooms for three, and the private Shinzan Hinoki bath for Beps and SW. Bring cash."],
+  ["Now", "Contact Seifuso (phone 0269-33-3295, 9:00–20:00, or the booking site). Ask how far ahead to request vegan meals, one room for three, and the private Shinzan Hinoki bath. Bring cash."],
+  ["Now", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Include breakfast."],
   ["Late January", "teamLab Planets tickets (non-refundable, changeable 3 times). Then Disneyland and Miyako Odori when sales open."],
   ["Feb 21, 10:00 am Japan time", "Nissay Theatre kabuki tickets for Apr 14 go on sale. Book the 11:30 am show."],
-  ["By mid-February", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Book refundable rates."],
   ["Shibuya view dinner (Apr 7)", "Pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
   ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6 at 2:00 pm, or Apr 14 at 5:00 pm; Asakusa paths only), Vegan tours (Apr 7; Apr 12 once it can be booked), Kyoto night tour, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop, Suishin."],
