@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan 2027 · Apr 5–15 (draft: Kyoto first)</title>
+<meta name="description" content="Draft alternative plan: Kyoto first."><meta name="robots" content="noindex">
+<style>
+  :root{
+    --ink:#1f2430; --muted:#6b7280; --paper:#faf7f2; --card:#ffffff; --line:#e6dfd3;
+    --tokyo:#c8423b; --nagano:#2f7d6b; --kyoto:#7a4fa3; --accent:#c8423b;
+    --beps:#2f7d6b; --duo:#b7791f; --all:#3b5ba5;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  header.hero{padding:56px 20px 36px;text-align:center;background:
+    radial-gradient(circle at 50% 120%, #f3d9d3 0, transparent 60%), var(--paper)}
+  .hero .sun{width:64px;height:64px;border-radius:50%;background:var(--tokyo);margin:0 auto 18px}
+  .hero h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.02em}
+  .hero p{margin:8px auto 0;max-width:620px;color:var(--muted)}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem}
+
+  /* route strip */
+  .route{max-width:900px;margin:28px auto 0;padding:0 20px}
+  .route ol{list-style:none;margin:0;padding:0;display:flex;align-items:flex-start;position:relative}
+  .route ol::before{content:"";position:absolute;left:8%;right:8%;top:11px;height:3px;background:var(--line)}
+  .route li{flex:1;text-align:center;position:relative;font-size:.85rem}
+  .route li i{display:block;width:22px;height:22px;border-radius:50%;margin:0 auto 6px;border:4px solid var(--paper);box-shadow:0 0 0 2px currentColor;background:currentColor}
+  .route li b{display:block;font-size:.95rem}
+  .route li small{color:var(--muted)}
+
+  nav.days{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin-top:28px}
+  nav.days div{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:1000px;margin:0 auto}
+  nav.days a{flex:0 0 auto;text-decoration:none;text-align:center;padding:4px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:.8rem;line-height:1.25}
+  nav.days a b{display:block;font-size:1rem}
+  nav.days a:hover{border-color:currentColor}
+
+  main{max-width:900px;margin:0 auto;padding:10px 20px 60px}
+  section.day{margin-top:44px}
+  .day-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--c);padding-bottom:8px}
+  .day-head .num{font-size:2.6rem;font-weight:800;color:var(--c);line-height:1}
+  .day-head .dow{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+  .day-head h2{margin:0;font-size:1.4rem;flex:1 1 220px}
+  .badge{font-size:.75rem;padding:2px 10px;border-radius:999px;color:#fff;background:var(--c)}
+  .stay{margin:10px 0 0;color:var(--muted);font-size:.9rem}
+
+  ol.timeline{list-style:none;margin:18px 0 0;padding:0 0 0 26px;border-left:3px solid var(--c)}
+  .stop{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 12px}
+  .stop::before{content:"";position:absolute;left:-36px;top:18px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--c)}
+  .stop .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .time{font-weight:700;font-size:.85rem;color:var(--c);min-width:70px}
+  .stop h3{margin:0;font-size:1.05rem;flex:1 1 200px}
+  .who{font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff;background:var(--all)}
+  .who.beps{background:var(--beps)} .who.duo{background:var(--duo)}
+  .who.opt{background:#8b8f99}
+  .stop.free{background:transparent;border:2px dashed var(--c)}
+  .stop.free h3{font-weight:600}
+  .who.free{background:transparent;color:var(--c);border:1.5px solid var(--c)}
+  .stop p{margin:6px 0 0;color:#454b57;font-size:.93rem}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .links a{font-size:.8rem;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:3px 10px;background:var(--paper)}
+  .links a:hover{background:var(--c);color:#fff;border-color:var(--c)}
+  .links a.map::before{content:"📍 "}
+  .links a.web::before{content:"🔗 "}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}
+  .split .col{border:2px dashed var(--line);border-radius:14px;padding:10px 10px 0}
+  .split .col h4{margin:0 0 8px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+  .split .col h4.b{color:var(--beps)} .split .col h4.d{color:var(--duo)}
+  .split .stop::before{display:none}
+  @media (max-width:700px){.split{grid-template-columns:1fr}}
+
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:16px}
+  .panel h2{margin-top:0}
+  .panel ul{margin:0;padding-left:20px}
+  .panel li{margin:6px 0}
+  h2.sec{margin:56px 0 0;font-size:1.5rem}
+  table{width:100%;border-collapse:collapse;font-size:.93rem}
+  td,th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 20px 50px}
+  .jp{font-size:.8rem;color:var(--muted);letter-spacing:.2em}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sun"></div>
+  <div class="jp">日本 · 二〇二七</div>
+  <h1>Japan 2027</h1>
+  <p><b>Draft: Kyoto first.</b> Beps, SW and SL. Tokyo, an onsen night near Mt. Fuji, Kyoto, and back to Tokyo. <a href="index.html">See the current plan</a>.</p>
+  <div class="facts">
+    <span>✈️ Land Narita Apr 5, 3:15 pm</span>
+    <span>✈️ Fly home Apr 15, 6:30 pm</span>
+    <span>🌸 Blossoms: Maruyama Park (Apr 9), Ninna-ji (Apr 11, optional)</span>
+  </div>
+  <div class="route">
+    <ol>
+      <li style="color:var(--tokyo)"><i></i><b>Tokyo</b><small>Apr 5–6</small></li>
+      <li style="color:var(--nagano)"><i></i><b>Hakone</b><small>Apr 7</small></li>
+      <li style="color:var(--kyoto)"><i></i><b>Kyoto</b><small>Apr 8–11</small></li>
+      <li style="color:var(--tokyo)"><i></i><b>Tokyo</b><small>Apr 12–15</small></li>
+    </ol>
+  </div>
+</header>
+
+<nav class="days"><div id="nav"></div></nav>
+<main id="days"></main>
+
+<main style="padding-top:0">
+  <h2 class="sec" id="stays">Where we're staying</h2>
+  <div class="panel"><table id="stay-table"></table></div>
+
+  <h2 class="sec" id="rules">Ground rules</h2>
+  <div class="panel"><ul>
+    <li><b>Food:</b> Beps is vegan (dashi and honey are fine). SW and SL have plain palates and eat no raw fish. Shared meals are easy places.</li>
+    <li><b>Baths:</b> private or in-room baths only.</li>
+    <li><b>Rooms:</b> two rooms with Western beds. The Hakone ryokan may use futons.</li>
+    <li><b>Luggage:</b> big bags are shipped between hotels (Ueno to Kyoto, handed over Apr 6 for arrival by Apr 8; Kyoto back to Ueno, handed over Apr 11 for arrival Apr 12). Carry a small overnight bag each on those nights. Day bag on trains.</li>
+  </ul></div>
+
+  <h2 class="sec" id="booking">Booking checklist</h2>
+  <div class="panel"><ul id="checklist"></ul></div>
+</main>
+
+<footer>Plans change. Check opening times and bookings before each day.</footer>
+
+<script>
+const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const M = (label, q) => ({label, url: maps(q), map: true});
+const W = (label, url) => ({label, url});
+
+const TOKYO = "#c8423b", NAGANO = "#2f7d6b", KYOTO = "#7a4fa3";
+
+/* who: all | beps | duo (SW and SL) | opt */
+const days = [
+ { n:5, dow:"Mon", title:"Touchdown in Tokyo", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+   stops:[
+    {t:"3:15 pm", title:"Land at Narita", links:[M("Narita Airport","Narita International Airport")]},
+    {t:"Evening", title:"Train to Ueno and check in", note:"Two rooms.", links:[W("Hotel website","https://www.gardenhotels.co.jp/ueno/eng/"),M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
+    {t:"Evening", free:true, title:"Free evening", note:"Simple dinner nearby."},
+   ]},
+ { n:6, dow:"Tue", title:"teamLab and Enoshima", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+   stops:[
+    {t:"9:00 am", title:"teamLab Planets", note:"Barefoot, with water up to knee height. Wear shorts. Lockers are small.", links:[W("Tickets","https://teamlabplanets.dmm.com/en/ticket"),M("Map","teamLab Planets TOKYO Toyosu")]},
+    {t:"~11:30 am", title:"Lunch at Vegan Ramen UZU", note:"After teamLab, with time to relax before leaving about 1:00. Inside teamLab Planets. The vegan lunch is for Beps (one miso ramen on the menu). SW and SL can have beverages and pastries there.", links:[W("Menu","https://vegan-uzu.com/pages/uzu-tokyo-en"),W("Reserve","https://www.tablecheck.com/shops/uzu-vegan/reserve")]},
+    {t:"~1:00 pm", title:"Train to Enoshima", note:"From Toyosu to Shimbashi, JR to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours, an estimate.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+    {t:"~2:30 pm", title:"Cats and sunset on Enoshima", note:"Shrines, cat spotting, lots of stairs (there are paid escalators) and sunset a little after 6:00 pm. Many shops close around 5:00 or 6:00. Enoshima has a restaurant, so dinner there is an option before heading back.", links:[M("Enoshima","Enoshima Island")]},
+    {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Times are estimates."},
+    {t:"Evening", free:true, title:"Free evening", note:"Dinner on the way back or near the hotel. Early night."},
+    {t:"Late evening", title:"Pack and hand over big bags", note:"Give the Ueno front desk your big bags tonight; they ship them to Kyoto and they wait at the Kyoto hotel for your arrival on Apr 8. Pack one small overnight bag each for Hakone."},
+   ]},
+ { n:7, dow:"Wed", title:"Mt. Fuji and a Hakone onsen night", place:"Hakone", c:NAGANO, stay:"Hakone onsen ryokan (to be chosen; private bath)",
+   stops:[
+    {t:"7:30 am", title:"Mt. Fuji and Hakone day trip", note:"Hotel pickup at 7:30 from Ueno, about 10 hours. The listing includes hotel drop-off in Tokyo, so ask Viator whether it can end in Hakone, since you are staying overnight. Covers Mt. Fuji 5th Station (weather permitting), Oshino Hakkai, Hakone Owakudani and a Lake Ashi pirate ship cruise. Check for a vegan lunch before booking. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Mt-Fuji-and-Hakone-Day-Trip/d334-130384P1"),M("Hakone","Hakone")]},
+    {t:"Evening", title:"Onsen ryokan in Hakone", note:"Not chosen or booked yet.", links:[M("Hakone","Hakone")]},
+   ]},
+ { n:8, dow:"Thu", title:"Travel day to Kyoto", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
+   stops:[
+    {t:"By about 10:00 am", title:"Check out of the Hakone ryokan", note:"Then to Odawara (about 30 to 40 minutes) and the Tokaido Shinkansen to Kyoto (about 2.5 hours; only some Hikari trains and all Kodama trains stop at Odawara). About 4 hours door to door. Check the 2027 timetables. Your big bags from Ueno should already be at the Kyoto hotel.", links:[M("Odawara Station","Odawara Station")]},
+    {t:"~3 pm", title:"Arrive in Kyoto and check in", note:"Two rooms. Then a short rest.", links:[W("Hotel website","https://www.gardenhotels.co.jp/kyoto-station/eng/"),M("Hotel","Mitsui Garden Hotel Kyoto Station")]},
+    {t:"Late afternoon", free:true, title:"Free time", note:"Find convenience store snacks to keep us going while we're out and about."},
+    {t:"~4:45 pm", title:"Dinner near Kyoto Station", note:"About an hour, finishing by 5:45 so you reach the meeting point before 6:00.", links:[M("Kyoto Station area","Kyoto Station")]},
+    {t:"6:00–9:00 pm", title:"Kyoto Night Tour: Samurai Secrets and Gion Dark History", note:"3 hours. Meet at 600 Higashishiokoji Kamadonocho, Shimogyo Ward, outside Kyoto Station. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Kyoto-Night-Tour-Samurai-Secrets-and-Gion-Dark-History/d332-5634116P12"),M("Meeting point","600 Higashishiokoji Kamadonocho Shimogyo Ward Kyoto 600-8215")]},
+   ]},
+ { n:9, dow:"Fri", title:"Kimono, tea and Miyako Odori", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
+   stops:[
+    {t:"~8:00–9:30 am", title:"Kiyomizu-dera", note:"Visit before the tea ceremony. Leave the hotel by about 7:30. The approach is steep, with stone steps. Open 6:00 am to 6:00 pm.", links:[W("Visitor info","https://www.kiyomizudera.or.jp/en/visit/"),M("Map","Kiyomizu-dera")]},
+    {t:"10:00–11:30 am", title:"Tea ceremony and kimono experience", note:"1.5 hours. Meet at Hairmake & Kimono Rental First Kiyomizu Shop, 100 Tatsumicho, Higashiyama Ward. The kimono rental lasts until 6:00 pm, so wear it to Miyako Odori.", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Kyoto-Tea-Ceremony-and-Kimono-Experience/d332-5555738P4"),M("Map","Hairmake & Kimono Rental First Kiyomizu Shop 100 Tatsumicho Higashiyama Ward Kyoto 605-0855")]},
+    {t:"~11:30 am", title:"Lunch in Higashiyama", note:"Restaurant not chosen yet.", links:[M("Higashiyama","Higashiyama Kyoto")]},
+    {t:"Midday", title:"Walk to Gion in kimono", note:"About 20–25 minutes (roughly 1.5 km, an estimate) through the Higashiyama lanes and Maruyama Park. A good cherry blossom photo stop in a kimono, especially at Maruyama Park if the trees are in bloom. Allow extra time, or take a 10-minute taxi.", links:[M("Maruyama Park","Maruyama Park Kyoto"),M("Gion Kobu Kaburenjo","Gion Kobu Kaburenjo Theater")]},
+    {t:"2:30 pm", title:"Miyako Odori", note:"Geisha dance performance at the Gion Kobu Kaburenjo theatre.", links:[M("Map","Gion Kobu Kaburenjo Theater")]},
+    {t:"By 6:00 pm", title:"Return the kimonos", note:"Back at Hairmake & Kimono Rental First Kiyomizu Shop. About a 20–25 minute walk from Gion, or a short taxi.", links:[M("Map","Hairmake & Kimono Rental First Kiyomizu Shop 100 Tatsumicho Higashiyama Ward Kyoto 605-0855")]},
+    {t:"Evening", free:true, title:"Free evening", note:"Casual dinner."},
+    {t:"8:00 pm", who:"opt", title:"Muscle Bar Kyoto", note:"71 Daikokucho, Kiyamachi BESTB.L.D 1F, Nakagyo Ward, Kyoto 604-8031. Entrance fee and reservation through Viator. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Muscle-Bar-Kyoto-Entrance-Fee-and-Reservation/d332-427786P75"),M("Map","〒604-8031 京都市中京区大黒町71 木屋町BESTB.L.D 1F")]},
+   ]},
+ { n:10, dow:"Sat", title:"Fushimi Inari and Arashiyama", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
+   stops:[
+    {t:"6:30 am", title:"Breakfast at the hotel", note:"Restaurant SAKI, B1F. Breakfast runs 6:30–10:00 am. Leave about 6:50 for the 7:00 meeting.", links:[W("Restaurant","https://www.gardenhotels.co.jp/kyoto-station/eng/restaurant/"),M("Hotel","Mitsui Garden Hotel Kyoto Station")]},
+    {t:"7:00 am", title:"Meet at 7-Eleven Heart-In", note:"JR Kyoto Station Central Entrance. The tour departs at 7:15.", links:[M("Map","7-Eleven Heart-In JR Kyoto Station Central Entrance")]},
+    {t:"7:15 am", title:"Early Bird tour, 4–5 hours", note:"Fushimi Inari (1.5 hours), Arashiyama Bamboo Forest (1 hour), Tenryu-ji (1 hour, admission included) and Togetsukyo Bridge (15 minutes).", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Kyoto-Nature-and-History-Early-Morning-Tour-with-Local-Tour-Guide/d332-470367P1"),M("Fushimi Inari","Fushimi Inari Taisha"),M("Arashiyama","Arashiyama Bamboo Grove"),M("Tenryu-ji","Tenryu-ji Kyoto")]},
+    {t:"~Noon", free:true, title:"Free time", note:"Lunch and a rest."},
+    {t:"Anytime", who:"opt", title:"A samurai experience", note:"TBD"},
+    {t:"Anytime", who:"opt", title:"Kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
+    {t:"Anytime", who:"opt", title:"Chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm. Fit it in when it suits.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
+    {t:"Anytime", who:"opt", title:"Explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
+    {t:"6:00 pm", title:"Dinner at Suishin: Saiin or Kyoto Station", note:"Choose one. Saiin branch: B1F of the Rhino Hotel. Take the Hankyu line from Kawaramachi to Saiin. Or the Kyoto Station branch (Sumibiyaki Sakabo Suishin): SK Building 2F, 719 Higashishiokojicho, about 2 minutes from the station and near your hotel. Check that it serves kamameshi.", links:[M("Saiin map","Sake to Kamameshi Suishin Saiin Kyoto"),M("Station map","炭火焼 酒房すいしん 京都駅前店"),W("Station branch site","https://k844422.gorp.jp/")]},
+   ]},
+ { n:11, dow:"Sun", title:"Free day in Kyoto, or Hiroshima", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
+   pick:"Choose your day",
+   options:[
+    {name:"Option A: Free day in Kyoto", stops:[
+      {t:"11:30 am–2:00 pm", who:"beps", title:"Tentative: vegan lunch tour, Shimabara", note:"Not bookable yet. Meet at B&B Hachi, 西新屋敷揚屋町46-3, Shimogyo Ward.", links:[W("Tour page","https://www.getyourguide.com/kyoto-l96826/hidden-vegan-kyoto-vegan-local-food-journey-with-a-local-t1065892?date_from=2027-04-11"),M("Map","B&B Hachi 〒600-8828 京都府京都市下京区西新屋敷揚屋町46-3")]},
+      {t:"All day", free:true, title:"Free time", note:"Explore at your own pace. Lunch and dinner on your own."},
+      {t:"Anytime", who:"opt", title:"A samurai experience", note:"TBD"},{t:"Anytime", who:"opt", title:"Kintsugi workshop", note:"Takatsuji Mihara Building, 323 Honeyacho, Shimogyo Ward. 1 hour. A session starts every hour until 5:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Traditional-Kintsugi-Workshop-in-Gion-Gold-Repair-Art/d332-478764P28"),M("Map","Takatsuji Mihara Building 323 Honeyacho Shimogyo Ward Kyoto 600-8425")]},
+      {t:"Anytime", who:"opt", title:"Chopstick-making workshop", note:"Nippo Kyoto Building No. 2, Senshojicho, Shimogyo Ward. 1 hour. A session starts every hour until 6:00 pm.", links:[W("Workshop page","https://www.viator.com/tours/Kyoto/Kyoto-Gion-Traditional-Chopstick-Making-Workshop/d332-478764P25"),M("Map","日宝京都２号館 Senshojicho Shimogyo Ward Kyoto 600-8076")]},
+      {t:"Anytime", who:"opt", title:"Explore Nishiki Market", note:"On your own. Most stalls close in the late afternoon, so check hours.", links:[M("Nishiki Market","Nishiki Market Kyoto")]},
+      {t:"Anytime", who:"opt", title:"Ninna-ji for late blossoms", note:"The Omuro cherries bloom late, so this is the best blossom chance in this version if other trees are past peak. Check the forecast and opening hours.", links:[M("Map","Ninna-ji")]},
+     {t:"Anytime", who:"opt", title:"Kyoto Loft, stationery", note:"Backup for Shibuya. In Mina Kyoto on Kawaramachi-dori below Sanjo. Listed hours 11:00 am to 9:00 pm; check before going.", links:[M("Map","京都ロフト ミーナ京都")]},
+     {t:"Anytime", who:"opt", title:"Hands Kyoto, stationery", note:"Backup for Shibuya. On Shijo-dori just east of Karasuma. Listed hours 10:00 am to 8:30 pm; check before going.", links:[W("Store page","https://kyoto.hands.net/"),M("Map","ハンズ京都店")]},
+     {t:"10:00 am or 2:00 pm", who:"opt", title:"Make an onigawara out of clay", note:"2 hours at 瓦工房 You家 (Kawarakobo Youya), 373-2 Yamazakicho, Higashiyama Ward. The 10:00 am start overlaps the 11:30 vegan lunch tour, so the 2:00 pm slot suits that plan. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Kyoto/Lets-make-only-one-original-ridge-end-tile-in-the-world/d332-426115P1"),M("Map","瓦工房 You家 373-2 Yamazakicho Higashiyama Ward Kyoto 605-0841")]},
+    ]},
+    {name:"Option B: Hiroshima and Miyajima", stops:[
+     {t:"~7:00 am", title:"Shinkansen Kyoto to Hiroshima", note:"About 1 hour 40 minutes, roughly 11,500 yen each way. Check the timetable and fare.", links:[M("Hiroshima Station","Hiroshima Station")]},
+     {t:"9:00 am", title:"Guided tour: Hiroshima and Miyajima", note:"Starts at Hiroshima Station. About 6.5 hours: the Atomic Bomb Dome, Peace Park and Miyajima shrine. Beps should check the lunch options. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Hiroshima/Hiroshima-and-Miyajima-6-5h-Guided-Tour-Dome-Park-and-Shrine/d4661-467981P20"),M("Miyajima","Itsukushima Shrine Miyajima")]},
+     {t:"Evening", title:"Back to Kyoto", note:"Around 6:00 pm, an estimate that depends on where the tour ends. Leaves time to rest before the kimono day."},
+    ]},
+   ],
+   after:[
+    {t:"Before the evening", title:"Pack and hand over big bags", note:"Pack one overnight bag each in the morning, then hand your big bags to the Kyoto front desk to ship to the Ueno hotel (arriving Apr 12). Confirm the cutoff time; with the evening activity and the early start for Tokyo tomorrow, do it before going out."},
+    {t:"~7:00 pm", who:"opt", title:"teamLab Biovortex Kyoto, all together", note:"An evening activity for everyone, after either plan. About 7 minutes' walk from Kyoto Station. Last entry 7:30 pm, closes 9:00 pm. Adults about 3,800 yen. Book a 7:00 slot.", links:[W("Official site","https://www.teamlab.art/e/kyoto/"),M("Map","teamLab Biovortex Kyoto 21-5 Higashikujo Higashi-Iwamotocho Minami-ku Kyoto")]},
+   ]},
+ { n:12, dow:"Mon", title:"Kyoto to Tokyo, Kabuki and the cats", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+   stops:[
+    {t:"~8:00 am", title:"Check out of the Kyoto hotel and take the Shinkansen to Tokyo", note:"About 2 hours 10 minutes, arriving at Tokyo Station about 10:10 am. Check the 2027 timetables. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting.", links:[M("Kyoto Station","Kyoto Station")]},
+    {t:"11:30 am", who:"opt", title:"Kabuki at Nissay Theatre", note:"This can't be scheduled for sure until February. Set times and duration are currently unknown. In Yurakucho, near Ginza. General sale opens Feb 21, 2027 at 10:00 am Japan time.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
+    {t:"~1:00 pm", who:"opt", title:"Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
+    {t:"~1:45 pm", free:true, title:"Free time for lunch", note:"Everyone together. Have lunch near Ueno."},
+    {t:"3:00 pm", title:"Check in at the Ueno hotel", note:"Your big bags from Kyoto should be waiting. Then we split up.", links:[M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
+   ],
+   split:{
+    beps:[
+     {t:"~3:30 pm", free:true, title:"Free time", note:"Explore at your own pace. Meet up with SW and SL for dinner."},
+    ],
+    duo:[
+       {t:"~3:30 pm", title:"Train to Kichijoji", note:"About 40 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
+       {t:"~4:15 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
+       {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
+    ]},
+   },
+ { n:13, dow:"Tue", title:"Sailor Moon, then Shibuya", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+   split:{
+    beps:[
+     {t:"~8:00–10:15 am", free:true, title:"Free morning", note:"Explore at will"},
+     {t:"10:50 am", title:"Meet at Ozeki supermarket", note:"Look for the Japan Food Travels sign.", links:[M("Map","Ozeki Shimokitazawa 2-9-5 Kitazawa Setagaya")]},
+     {t:"11:00 am–2:00 pm", title:"Vegan food tour, Shimokitazawa", links:[M("Shimokitazawa","Shimokitazawa Station")]},
+    ],
+    duo:[
+     {t:"9:00 am–1:00 pm", title:"Tokyo Disneyland", links:[M("Map","Tokyo Disneyland")]},
+     {t:"~1:30 pm", who:"opt", title:"Tokyo Station Character Street", note:"A quick stop on the way to Harajuku. Leave by about 2:00.", links:[M("Map","Tokyo Character Street Tokyo Station")]},
+    ]},
+   after:[
+    {t:"~2:30 pm", title:"Meet outside the Sailor Moon Store", note:"Everyone meets here, then goes in together. Laforet Harajuku, B0.5F. Usually open from 11:00 am; closing time varies by listing, so check.", links:[W("Store website","https://sailormoon-store.com/"),M("Map","Sailor Moon Store Laforet Harajuku")]},
+    {t:"Afternoon", free:true, title:"Explore Harajuku", note:"Takeshita Street and Meiji Jingu.", links:[M("Takeshita Street","Takeshita Street Harajuku"),M("Meiji Jingu","Meiji Jingu")]},
+    {t:"~5:00 pm", who:"opt", title:"Saint Marc Café, Shibuya", note:"2-29-8 Dogenzaka. Check that it is still open.", links:[M("Map","サンマルクカフェ 渋谷道玄坂 Shibuya Dogenzaka 2-29-8")]},
+    {t:"~5:00 pm", who:"opt", title:"Shibuya Loft", note:"Stationery. Check hours.", links:[M("Map","Shibuya Loft")]},
+    {t:"~5:00 pm", title:"Hachiko statue and Scramble Crossing", note:"Head to Shibuya together. The statue is outside Shibuya Station's Hachiko Exit; see the crossing at dusk.", links:[M("Hachiko statue","Hachiko Statue Shibuya"),M("Scramble Crossing","Shibuya Scramble Crossing")]},
+    {t:"~6:00 pm", title:"Dinner with a view", note:"Restaurant not chosen yet. Ideas: Soak (18F, Miyashita Park North), Ce La Vi (18F) or the shabu-shabu spot on the 12F of Scramble Square. Beps eats beforehand.", links:[W("Soak","https://soaks.tokyo/"),M("Soak map","Soak Rooftop Restaurant Bar Miyashita Park North Shibuya"),M("Ce La Vi","CE LA VI Tokyo Shibuya"),M("Scramble Square","Shibuya Scramble Square")]},
+   ]},
+ { n:14, dow:"Wed", title:"Another day in Tokyo: Asakusa", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+   stops:[
+    {t:"9:00 am", title:"Senso-ji and Imado Shrine", note:"Senso-ji is Tokyo's oldest temple. Imado Shrine (今戸神社) is known for maneki neko lucky cats, about 15 minutes' walk north, and closes at 4:00 pm. Check opening hours.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸")]},
+    {t:"Midday", title:"Lunch in Asakusa", note:"Restaurant not chosen yet."},
+    {t:"Afternoon", free:true, title:"Shopping in Asakusa", note:"Browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
+    {t:"5:00–7:00 pm", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. The confirmed times were for Apr 8, so re-check this date and slot.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+    {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
+   ]},
+ { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
+   stops:[
+    {t:"7:00 am", title:"Gotokuji temple", note:"The lucky cat temple. Check out and leave bags first, then leave Ueno around 7:00. Arrive about 8:00, when the charm office is listed to open. Be back by 12:45 for bags.", links:[M("Map","豪徳寺 世田谷区豪徳寺2-24-7")]},
+    {t:"12:45 pm", title:"Pick up bags at the hotel"},
+    {t:"~1:00 pm", title:"Skyliner to Narita", note:"Arrive by about 3:30 pm.", links:[M("Narita Airport","Narita International Airport")]},
+    {t:"6:30 pm", title:"Flight home"},
+   ]},
+];
+
+const stays = [
+  ["Apr 5–6, Apr 12–14", "Mitsui Garden Hotel Ueno", "Two rooms. The front desk ships big bags to the Kyoto hotel after you hand them over on Apr 6. Two separate stays at the same hotel; check whether keeping the rooms is cheaper.", "Mitsui Garden Hotel Ueno Tokyo", "https://www.gardenhotels.co.jp/ueno/eng/"],
+  ["Apr 7", "Hakone onsen ryokan (to be chosen)", "Private or in-room bath, vegan meals on request, one room for three. Not booked yet.", "Hakone", ""],
+  ["Apr 8–11", "Mitsui Garden Hotel Kyoto Station", "Two rooms. Big bags arrive from Ueno before you do.", "Mitsui Garden Hotel Kyoto Station", "https://www.gardenhotels.co.jp/kyoto-station/eng/"],
+];
+
+const checklist = [
+  ["Decide", "Mid-March: check the bloom forecast and choose between this version and the current plan."],
+  ["Now", "Choose and book a Hakone onsen ryokan for Apr 7: a private or in-room bath, vegan meals on request, one room for three. Ask Viator whether the Mt. Fuji and Hakone tour can end in Hakone instead of returning to Tokyo."],
+  ["Now", "Mitsui Garden Hotel Ueno (Apr 5–6 and 12–14) and Mitsui Garden Hotel Kyoto Station (Apr 8–11), two rooms each. Include breakfast."],
+  ["Late January", "teamLab Planets tickets for Apr 6 (non-refundable, changeable 3 times). Then Disneyland (Apr 13) and Miyako Odori (Apr 9) when sales open."],
+  ["Feb 21, 10:00 am Japan time", "Nissay Theatre kabuki tickets for Apr 12 go on sale. Book the 11:30 am show."],
+  ["Shibuya view dinner (Apr 13)", "Pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
+  ["Re-check dates", "Mt. Fuji and Hakone tour (Apr 7, 7:30 am pickup), Samurai Ninja Museum sword experience (Apr 14 at 5:00 pm; the confirmed times were for Apr 8), Tokyo vegan food tour (Apr 13), Kyoto vegan lunch tour (Apr 11), Kyoto night tour (Apr 8), Early Bird tour (Apr 10), tea ceremony and kimono (Apr 9), chopstick workshop, Suishin."],
+  ["Before leaving", "Luggage forwarding, Suica/PASMO, an eSIM."],
+];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const WHO = {all:"Everyone", beps:"Beps", duo:"SW & SL", opt:"Optional"};
+
+function linksHtml(ls){
+  if(!ls || !ls.length) return "";
+  return '<div class="links">' + ls.map(l =>
+    `<a class="${l.map ? "map" : "web"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("") + "</div>";
+}
+function stopHtml(s, who){
+  const w = s.who || who;
+  const badge = ((w && w !== "all") ? `<span class="who ${w}">${WHO[w]}</span>` : "") +
+    (s.free ? `<span class="who free">Free time</span>` : "");
+  return `<li class="stop${s.free ? " free" : ""}"><div class="top"><span class="time">${esc(s.t)}</span><h3>${esc(s.title)}</h3>${badge}</div>` +
+    (s.note ? `<p>${esc(s.note)}</p>` : "") + linksHtml(s.links) + `</li>`;
+}
+const list = (arr, who) => `<ol class="timeline">${arr.map(s => stopHtml(s, who)).join("")}</ol>`;
+
+document.getElementById("nav").innerHTML = days.map(d =>
+  `<a href="#d${d.n}" style="color:${d.c}"><b>${d.n}</b>${d.dow}</a>`).join("");
+
+document.getElementById("days").innerHTML = days.map(d => {
+  let body = "";
+  if(d.stops) body = list(d.stops);
+  if(d.split){
+    body += `<div class="split" style="margin-top:18px">
+      <div class="col"><h4 class="b">Beps</h4>${list(d.split.beps,"beps").replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div>
+      <div class="col"><h4 class="d">SW &amp; SL</h4>${list(d.split.duo,"duo").replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div></div>`;
+  }
+  if(d.options){
+    body += `<p class="stay">${d.pick || "After 2:00 pm"}, pick one path:</p><div class="split">` + d.options.map(o =>
+      `<div class="col"><h4>${esc(o.name)}</h4>${list(o.stops).replace('class="timeline"','class="timeline" style="border:0;padding:0;margin:0"')}</div>`).join("") + `</div>`;
+  }
+  if(d.after) body += list(d.after);
+  return `<section class="day" id="d${d.n}" style="--c:${d.c}">
+    <div class="day-head"><span class="num">${d.n}</span><div><div class="dow">${d.dow} · April</div></div>
+      <h2>${esc(d.title)}</h2><span class="badge">${esc(d.place)}</span></div>
+    <p class="stay">🛏 ${esc(d.stay)}</p>${body}</section>`;
+}).join("");
+
+document.getElementById("stay-table").innerHTML =
+  "<tr><th>Nights</th><th>Place</th><th>Notes</th><th></th></tr>" +
+  stays.map(s => `<tr><td>${esc(s[0])}</td><td><b>${esc(s[1])}</b></td><td>${esc(s[2])}</td><td><a href="${maps(s[3])}" target="_blank" rel="noopener">📍 Map</a>${s[4] ? ` · <a href="${s[4]}" target="_blank" rel="noopener">🔗 Website</a>` : ""}</td></tr>`).join("");
+
+document.getElementById("checklist").innerHTML =
+  checklist.map(c => `<li><b>${esc(c[0])}:</b> ${esc(c[1])}</li>`).join("");
+</script>
+</body>
+</html>
