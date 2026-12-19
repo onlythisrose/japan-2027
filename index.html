@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Japan 2027 · Apr 5–15</title>
-<meta name="description" content="Beps, SW and SL's Japan trip: Tokyo, Nagano, Kyoto, Tokyo.">
+<meta name="description" content="Beps, SW and SL's Japan trip: Tokyo, Hakone, Kyoto, Tokyo.">
 <style>
   :root{
     --ink:#1f2430; --muted:#6b7280; --paper:#faf7f2; --card:#ffffff; --line:#e6dfd3;
@@ -90,7 +90,7 @@
   <div class="sun"></div>
   <div class="jp">日本 · 二〇二七</div>
   <h1>Japan 2027</h1>
-  <p>Beps, SW and SL. Tokyo, snow monkeys in Nagano, Kyoto, and back to Tokyo for Kabuki.</p>
+  <p>Beps, SW and SL. Tokyo, an onsen night near Mt. Fuji, Kyoto, and back to Tokyo for Kabuki.</p>
   <div class="facts">
     <span>✈️ Land Narita Apr 5, 3:15 pm</span>
     <span>✈️ Fly home Apr 15, 6:30 pm</span>
@@ -99,7 +99,7 @@
   <div class="route">
     <ol>
       <li style="color:var(--tokyo)"><i></i><b>Tokyo</b><small>Apr 5–8</small></li>
-      <li style="color:var(--nagano)"><i></i><b>Yudanaka</b><small>Apr 9</small></li>
+      <li style="color:var(--nagano)"><i></i><b>Hakone</b><small>Apr 9</small></li>
       <li style="color:var(--kyoto)"><i></i><b>Kyoto</b><small>Apr 10–13</small></li>
       <li style="color:var(--tokyo)"><i></i><b>Tokyo</b><small>Apr 14–15</small></li>
     </ol>
@@ -117,7 +117,7 @@
   <div class="panel"><ul>
     <li><b>Food:</b> Beps is vegan (dashi and honey are fine). SW and SL have plain palates and eat no raw fish. Shared meals are easy places.</li>
     <li><b>Baths:</b> private or in-room baths only.</li>
-    <li><b>Rooms:</b> two rooms with Western beds. The Yudanaka ryokan uses futons.</li>
+    <li><b>Rooms:</b> two rooms with Western beds. The Hakone ryokan may use futons.</li>
     <li><b>Luggage:</b> big bags are shipped between hotels (Ueno to Kyoto on Apr 9, Kyoto back to Ueno on Apr 13). Day bag on trains.</li>
   </ul></div>
 
@@ -142,31 +142,14 @@ const days = [
     {t:"Evening", title:"Train to Ueno and check in", note:"Two rooms.", links:[W("Hotel website","https://www.gardenhotels.co.jp/ueno/eng/"),M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
     {t:"Evening", free:true, title:"Free evening", note:"Simple dinner nearby."},
    ]},
- { n:6, dow:"Tue", title:"teamLab, then Asakusa, Enoshima or cats", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+ { n:6, dow:"Tue", title:"teamLab and Enoshima", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    stops:[
     {t:"9:00 am", title:"teamLab Planets", note:"Barefoot, with water up to knee height. Wear shorts. Lockers are small.", links:[W("Tickets","https://teamlabplanets.dmm.com/en/ticket"),M("Map","teamLab Planets TOKYO Toyosu")]},
-    {t:"~11:00 am", title:"Lunch at Vegan Ramen UZU", note:"Inside teamLab Planets. The vegan lunch is for Beps (one miso ramen on the menu). SW and SL can have beverages and pastries there.", links:[W("Menu","https://vegan-uzu.com/pages/uzu-tokyo-en"),W("Reserve","https://www.tablecheck.com/shops/uzu-vegan/reserve")]},
-   ],
-   pick:"After lunch",
-   options:[
-    {name:"Option A: Asakusa", stops:[
-      {t:"Before 2:00 pm", free:true, title:"Free time in Asakusa", note:"Explore at your own pace, including Senso-ji, Tokyo's oldest temple, and Imado Shrine (今戸神社), known for maneki neko lucky cats, about 15 minutes' walk north. Visit the shrine now, since it closes at 4:00 pm. The Senso-ji main hall closes at 5:00 pm. Also browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
-      {t:"2:00–4:00 pm", who:"opt", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. More free time in Asakusa afterward; the Senso-ji main hall is open until 5:00 pm.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
-     {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
-    ]},
-    {name:"Option B: Enoshima", stops:[
-     {t:"~12:30 pm", title:"Train to Enoshima", note:"From Toyosu to Shimbashi, JR to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours, an estimate.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
-     {t:"~2:00 pm", title:"Cats and sunset on Enoshima", note:"Shrines, cat spotting, lots of stairs and sunset a little after 6:00 pm. Many shops close around 5:00 or 6:00.", links:[M("Enoshima","Enoshima Island")]},
-     {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Replaces the sword experience."},
-    ]},
-    {name:"Option C: Petit Mura cats", stops:[
-     {t:"~12:30 pm", title:"Train to Kichijoji", note:"From Toyosu via Tokyo Station, then the JR Chuo Line. About 50 minutes, an estimate.", links:[M("Kichijoji Station","Kichijoji Station")]},
-     {t:"~1:30 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm. About 45 minutes back to Ueno afterward.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
-     {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
-    ]},
-   ],
-   after:[
-    {t:"Evening", free:true, title:"Free evening", note:"Dinner in Asakusa or near the hotel. Early night."},
+    {t:"~11:30 am", title:"Lunch at Vegan Ramen UZU", note:"After teamLab, with time to relax before leaving about 1:00. Inside teamLab Planets. The vegan lunch is for Beps (one miso ramen on the menu). SW and SL can have beverages and pastries there.", links:[W("Menu","https://vegan-uzu.com/pages/uzu-tokyo-en"),W("Reserve","https://www.tablecheck.com/shops/uzu-vegan/reserve")]},
+    {t:"~1:00 pm", title:"Train to Enoshima", note:"From Toyosu to Shimbashi, JR to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours, an estimate.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
+    {t:"~2:30 pm", title:"Cats and sunset on Enoshima", note:"Shrines, cat spotting, lots of stairs (there are paid escalators) and sunset a little after 6:00 pm. Many shops close around 5:00 or 6:00. Enoshima has a restaurant, so dinner there is an option before heading back.", links:[M("Enoshima","Enoshima Island")]},
+    {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Times are estimates."},
+    {t:"Evening", free:true, title:"Free evening", note:"Dinner on the way back or near the hotel. Early night."},
    ]},
  { n:7, dow:"Wed", title:"Sailor Moon, then Shibuya", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    split:{
@@ -187,22 +170,23 @@ const days = [
     {t:"~5:00 pm", title:"Hachiko statue and Scramble Crossing", note:"Head to Shibuya together. The statue is outside Shibuya Station's Hachiko Exit; see the crossing at dusk.", links:[M("Hachiko statue","Hachiko Statue Shibuya"),M("Scramble Crossing","Shibuya Scramble Crossing")]},
     {t:"~6:00 pm", title:"Dinner with a view", note:"Restaurant not chosen yet. Ideas: Soak (18F, Miyashita Park North), Ce La Vi (18F) or the shabu-shabu spot on the 12F of Scramble Square. Beps eats beforehand.", links:[W("Soak","https://soaks.tokyo/"),M("Soak map","Soak Rooftop Restaurant Bar Miyashita Park North Shibuya"),M("Ce La Vi","CE LA VI Tokyo Shibuya"),M("Scramble Square","Shibuya Scramble Square")]},
    ]},
- { n:8, dow:"Thu", title:"Mt. Fuji day trip", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
+ { n:8, dow:"Thu", title:"Another day in Tokyo: Asakusa", place:"Tokyo", c:TOKYO, stay:"Mitsui Garden Hotel Ueno",
    stops:[
-    {t:"7:30 am", title:"Mt. Fuji and Hakone day trip", note:"Hotel pickup at 7:30 and drop-off, about 10 hours. Covers Mt. Fuji 5th Station (weather permitting), Oshino Hakkai, Hakone Owakudani and a Lake Ashi pirate ship cruise. Check for a vegan lunch before booking. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Mt-Fuji-and-Hakone-Day-Trip/d334-130384P1"),M("Hakone","Hakone")]},
-    {t:"Evening", free:true, title:"Free evening", note:"Easy dinner near the hotel."},
+    {t:"9:00 am", title:"Senso-ji and Imado Shrine", note:"Senso-ji is Tokyo's oldest temple. Imado Shrine (今戸神社) is known for maneki neko lucky cats, about 15 minutes' walk north, and closes at 4:00 pm. Check opening hours.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸")]},
+    {t:"Midday", title:"Lunch in Asakusa", note:"Restaurant not chosen yet."},
+    {t:"Afternoon", free:true, title:"Shopping in Asakusa", note:"Browse Nakamise Shopping Street (the approach to Senso-ji) and Asakusa Shin-Nakamise Shopping Street.", links:[M("Nakamise Street","Nakamise Shopping Street Asakusa"),M("Shin-Nakamise","Asakusa Shin-Nakamise Shopping Street")]},
+    {t:"5:00–7:00 pm", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. Times confirmed.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
+    {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
+    {t:"Evening", title:"Pack and hand over big bags", note:"Give the Ueno front desk your big bags tonight; they ship them to Kyoto. Pack one overnight bag each for Hakone."},
    ]},
- { n:9, dow:"Fri", title:"Snow monkeys", place:"Yudanaka", c:NAGANO, stay:"Seifuso, Yudanaka (futons, private bath)",
+ { n:9, dow:"Fri", title:"Mt. Fuji and a Hakone onsen night", place:"Hakone", c:NAGANO, stay:"Hakone onsen ryokan (to be chosen; private bath)",
    stops:[
-    {t:"7:30 am", title:"Shinkansen Ueno to Nagano", note:"Asama 603 in an older timetable, arriving about 9:13 am. Confirm for 2027. Leave the hotel by about 7:00. Give the Ueno front desk your big bags the evening before; they ship them to Kyoto. Take an overnight bag only.", links:[M("Ueno Station","Ueno Station")]},
-    {t:"Midday", title:"Yudanaka: drop bags at Seifuso", note:"Nagano Dentetsu line from Nagano, about 38 minutes per the ryokan. Seifuso is a 2-minute walk from the station and holds bags before the 3:00 pm check-in.", links:[W("Ryokan website","https://www.yudanaka-seifuso.com/english/"),M("Map","Seifuso Yudanaka")]},
-    {t:"Late morning", free:true, title:"Lunch in Yudanaka", note:"Before the tour."},
-    {t:"12:20 pm", title:"Guided Jigokudani Snow Monkey Park tour", note:"Starts at Yudanaka Station, about 40 minutes at the park. Afternoon free at the ryokan, with a private bath.", links:[W("Tour page","https://www.viator.com/tours/Nagano/Explore-Jigokudani-Snow-Monkey-Park-and-Taste-Local-Sake/d23523-22178P7"),M("Map","Jigokudani Monkey Park")]},
-    {t:"Night", title:"Seifuso ryokan", note:"Check-in 3:00 pm, check-out 10:00 am. Vegan meals on request. A private bath is free on request, subject to availability. Cash only.", links:[W("Ryokan website","https://www.yudanaka-seifuso.com/english/"),M("Map","Seifuso Yudanaka")]},
+    {t:"7:30 am", title:"Mt. Fuji and Hakone day trip", note:"Hotel pickup at 7:30 from Ueno, about 10 hours. The listing includes hotel drop-off in Tokyo, so ask Viator whether it can end in Hakone, since you are staying overnight. Covers Mt. Fuji 5th Station (weather permitting), Oshino Hakkai, Hakone Owakudani and a Lake Ashi pirate ship cruise. Check for a vegan lunch before booking. Not yet booked.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Mt-Fuji-and-Hakone-Day-Trip/d334-130384P1"),M("Hakone","Hakone")]},
+    {t:"Evening", title:"Onsen ryokan in Hakone", note:"Not chosen or booked yet.", links:[M("Hakone","Hakone")]},
    ]},
  { n:10, dow:"Sat", title:"Travel day to Kyoto", place:"Kyoto", c:KYOTO, stay:"Mitsui Garden Hotel Kyoto Station",
    stops:[
-    {t:"By 10:00 am", title:"Check out of Seifuso", note:"Then the Nagano Dentetsu line to Nagano (about 38 minutes), the Hokuriku Shinkansen to Tokyo (about 1 hour 40 minutes) and the Tokaido Shinkansen to Kyoto (about 2 hours 10 minutes). About 5.5 hours door to door. Check the 2027 timetables.", links:[M("Nagano Station","Nagano Station")]},
+    {t:"By about 10:00 am", title:"Check out of the Hakone ryokan", note:"Then to Odawara (about 30 to 40 minutes) and the Tokaido Shinkansen to Kyoto (about 2.5 hours; only some Hikari trains and all Kodama trains stop at Odawara). About 4 hours door to door. Check the 2027 timetables. Your big bags are already in Kyoto.", links:[M("Odawara Station","Odawara Station")]},
     {t:"~3 pm", title:"Arrive in Kyoto and check in", note:"Two rooms. Then a short rest.", links:[W("Hotel website","https://www.gardenhotels.co.jp/kyoto-station/eng/"),M("Hotel","Mitsui Garden Hotel Kyoto Station")]},
     {t:"Late afternoon", free:true, title:"Free time", note:"Find convenience store snacks to keep us going while we're out and about."},
     {t:"~4:45 pm", title:"Dinner near Kyoto Station", note:"About an hour, finishing by 5:45 so you reach the meeting point before 6:00.", links:[M("Kyoto Station area","Kyoto Station")]},
@@ -258,28 +242,21 @@ const days = [
    stops:[
     {t:"~7:15 am", title:"Check out of the Kyoto hotel", note:"An early start for the 8:00 train. The front desk ships your big bags to Ueno, so carry only the overnight bag."},
     {t:"8:00 am", title:"Shinkansen Kyoto to Tokyo", note:"About 2 hours 10 minutes. For Mt. Fuji views, sit on the left side heading east (seats A or B), weather permitting."},
-    {t:"11:30 am", who:"opt", title:"Kabuki at Nissay Theatre", note:"This can't be scheduled for sure until February. Set times and duration are currently unknown. Drop overnight bags in a locker and be there by about 11:00. In Yurakucho, near Ginza. General sale opens Feb 21, 2027 at 10:00 am Japan time.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
+    {t:"11:30 am", who:"opt", title:"Kabuki at Nissay Theatre", note:"This can't be scheduled for sure until February. Set times and duration are currently unknown. In Yurakucho, near Ginza. General sale opens Feb 21, 2027 at 10:00 am Japan time.", links:[W("Show details","https://www.kabuki-bito.jp/theaters/other/play/1002"),W("Closure notice","https://www.kabuki-bito.jp/news/10213"),M("Map","日生劇場 Nissay Theatre Yurakucho")]},
     {t:"~1:00 pm", who:"opt", title:"Itoya stationery, Ginza", note:"About 10 minutes' walk from Nissay Theatre. Adds time before the hotel stop. Check hours.", links:[M("Map","銀座 伊東屋 本店 Ginza Itoya")]},
-    {t:"~1:30 pm", title:"Check in or drop bags at the Ueno hotel", note:"About 10 minutes on the JR Yamanote line from Yurakucho. Check-in is usually 3:00 pm, so you may only be able to leave bags.", links:[M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
+    {t:"~1:30 pm", free:true, title:"Free time for lunch", note:"Everyone together. Have lunch near Ueno."},
+    {t:"3:00 pm", title:"Check in at the Ueno hotel", note:"Then we split up.", links:[M("Hotel","Mitsui Garden Hotel Ueno Tokyo")]},
    ],
-   pick:"After the hotel stop (leaving Ueno about 2:00 pm)",
-   options:[
-    {name:"Option A: Petit Mura cats", stops:[
-     {t:"~2:00 pm", title:"Train to Kichijoji", note:"From Ueno, about 40 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
-     {t:"~2:45 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
-     {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
+   split:{
+    beps:[
+     {t:"~3:30 pm", free:true, title:"Free time", note:"Explore at your own pace. Meet up with SW and SL for dinner."},
+    ],
+    duo:[
+       {t:"~3:30 pm", title:"Train to Kichijoji", note:"From Ueno, about 40 minutes. Times are estimates.", links:[M("Kichijoji Station","Kichijoji Station")]},
+       {t:"~4:15 pm", title:"Temari no Oshiro cat café, Petit Mura", note:"Weekday hours are listed as 11:00 am to 8:00 pm.", links:[W("Website","https://temarinooshiro.com/"),M("Map","てまりのおしろ 吉祥寺")]},
+       {t:"Anytime", who:"opt", title:"Saint Marc Café, Kichijoji", note:"By the station's north exit, 1-4-17 Kichijoji Honcho. Listed hours 7:00 am to 10:30 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/535/"),M("Map","サンマルクカフェ 吉祥寺北口駅前店")]},
     ]},
-    {name:"Option B: Enoshima", stops:[
-     {t:"~2:00 pm", title:"Train to Enoshima", note:"JR from Ueno to Fujisawa, then Odakyu to Katase-Enoshima. About 1.5 hours.", links:[M("Katase-Enoshima Station","Katase-Enoshima Station")]},
-     {t:"~3:30 pm", title:"Cats and sunset on Enoshima", note:"About 2.5 hours here: sunset is a little after 6:00 and many shops close around 5:00 or 6:00.", links:[M("Enoshima","Enoshima Island")]},
-     {t:"Evening", title:"Return to Ueno", note:"About 1.5 hours. Times are estimates, so check a route planner."},
-    ]},
-    {name:"Option C: Asakusa", stops:[
-     {t:"~2:15 pm", free:true, title:"Free time in Asakusa", note:"Imado Shrine closes at 4:00 pm and the Senso-ji main hall at 5:00 pm. Nakamise Shopping Street too.", links:[M("Senso-ji","Senso-ji Asakusa"),M("Imado Shrine","今戸神社 台東区今戸"),M("Nakamise Street","Nakamise Shopping Street Asakusa")]},
-     {t:"5:00 pm", who:"opt", title:"Sword experience, Samurai Ninja Museum Asakusa", note:"1-8-13 Nishiasakusa, Taito. Museum tour included. For today only if you did not do it on Apr 6. Check the time slot when booking. Confirm a 5:00 pm slot is offered when booking. Visit Senso-ji first.", links:[W("Tour page","https://www.viator.com/tours/Tokyo/Samurai-Sword-Experience-for-Kids-and-Families-Museum-Tour-included/d334-51440P95"),M("Map","Samurai Ninja Museum Asakusa Tokyo 1-8-13 Nishiasakusa")]},
-     {t:"Anytime", who:"opt", title:"Saint Marc Café, Asakusa ROX", note:"1-25-15 Asakusa. Listed hours 9:00 am to 9:00 pm; check before going.", links:[W("Store page","https://www.saint-marc-hd.com/saintmarccafe/shop/748/"),M("Map","サンマルクカフェ 浅草ROX店")]},
-    ]},
-   ]},
+   },
  { n:15, dow:"Thu", title:"Sayonara", place:"Tokyo", c:TOKYO, stay:"Flight 6:30 pm from Narita",
    stops:[
     {t:"7:00 am", title:"Gotokuji temple", note:"The lucky cat temple. Check out and leave bags first, then leave Ueno around 7:00. Arrive about 8:00, when the charm office is listed to open. Be back by 12:45 for bags.", links:[M("Map","豪徳寺 世田谷区豪徳寺2-24-7")]},
@@ -290,19 +267,19 @@ const days = [
 ];
 
 const stays = [
-  ["Apr 5–8, Apr 14", "Mitsui Garden Hotel Ueno", "Two rooms. The front desk ships big bags to the Kyoto hotel on the morning of Apr 9. Pack an overnight bag for Yudanaka.", "Mitsui Garden Hotel Ueno Tokyo", "https://www.gardenhotels.co.jp/ueno/eng/"],
-  ["Apr 9", "Seifuso, Yudanaka", "Tatami rooms (futons), vegan meals, private bath on request. Cash only.", "Seifuso Yudanaka", "https://www.yudanaka-seifuso.com/english/"],
+  ["Apr 5–8, Apr 14", "Mitsui Garden Hotel Ueno", "Two rooms. The front desk ships big bags to the Kyoto hotel on the morning of Apr 9. Pack an overnight bag for Hakone.", "Mitsui Garden Hotel Ueno Tokyo", "https://www.gardenhotels.co.jp/ueno/eng/"],
+  ["Apr 9", "Hakone onsen ryokan (to be chosen)", "Private or in-room bath, vegan meals on request, one room for three. Not booked yet.", "Hakone", ""],
   ["Apr 10–13", "Mitsui Garden Hotel Kyoto Station", "Two rooms.", "Mitsui Garden Hotel Kyoto Station", "https://www.gardenhotels.co.jp/kyoto-station/eng/"],
 ];
 
 const checklist = [
-  ["Now", "Contact Seifuso (phone 0269-33-3295, 9:00–20:00, or the booking site). Ask how far ahead to request vegan meals, one room for three, and the private Shinzan Hinoki bath. Bring cash."],
+  ["Now", "Choose and book a Hakone onsen ryokan for Apr 9: a private or in-room bath, vegan meals on request, one room for three. Ask Viator whether the Mt. Fuji and Hakone tour can end in Hakone instead of returning to Tokyo."],
   ["Now", "Mitsui Garden Hotel Ueno (Apr 5–8, 14) and Mitsui Garden Hotel Kyoto Station (Apr 10–13), two rooms each. Include breakfast."],
   ["Late January", "teamLab Planets tickets (non-refundable, changeable 3 times). Then Disneyland and Miyako Odori when sales open."],
   ["Feb 21, 10:00 am Japan time", "Nissay Theatre kabuki tickets for Apr 14 go on sale. Book the 11:30 am show."],
   ["Shibuya view dinner (Apr 7)", "Pick a restaurant and reserve for 3 at about 6:00 pm. Beps eats beforehand, so only a light side is needed."],
   ["Mid-March", "Check the bloom forecast and adjust the Kyoto days."],
-  ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 6 at 2:00 pm, or Apr 14 at 5:00 pm; Asakusa paths only), Vegan tours (Apr 7; Apr 12 once it can be booked), Kyoto night tour, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop, Suishin."],
+  ["2–3 weeks out", "Samurai Ninja Museum sword experience (Apr 8 at 5:00 pm), Vegan tours (Apr 7; Apr 12 once it can be booked), Kyoto night tour, tea ceremony, kimono, Mt. Fuji tour, chopstick workshop, Suishin."],
   ["Before leaving", "Luggage forwarding, Suica/PASMO, an eSIM."],
 ];
 
